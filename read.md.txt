@@ -1,0 +1,49 @@
+# 🌍 Travel Guide Website
+
+A modern travel booking and destination explorer website built using:
+
+- HTML
+- CSS
+- JavaScript
+- PHP (Backend)
+- MySQL (Database)
+
+---
+
+## 🚀 Features
+
+- 🔐 Login & Signup Authentication
+- 🏝 Ocean themed UI
+- 🎥 Hero background video
+- 💰 Budget range slider (live update)
+- 🔍 Destination search
+- 📱 Responsive design
+
+---
+
+## 📂 Project Structure
+
+travel-guide-frontend/
+│
+├── index.html
+├── signup.html
+├── home.html
+├── css/
+├── js/
+└── assets/
+
+---
+
+## 🛠 How to Run
+
+1. Install XAMPP
+2. Move backend folder into htdocs
+3. Start Apache & MySQL
+4. Open browser:
+   http://localhost/travel-guide-frontend/index.html
+
+---
+
+## 👩‍💻 Author
+
+Devanjana Nambiar
